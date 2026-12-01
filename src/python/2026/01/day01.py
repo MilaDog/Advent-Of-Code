@@ -32,7 +32,7 @@ class Solution:
 
     def part_02(self) -> None:
         """Solve Part 02 of the problem."""
-        tlt: int = math.prod([x[0] for x in list(sorted(self.cnter.items(), key=lambda x: x[1]))[:3]], start=1)
+        tlt: int = math.prod([x[0] for x in self.cnter.most_common()[:-4:-1]], start=1)
         print(f"Part 02: {tlt}")
 
 
