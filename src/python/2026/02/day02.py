@@ -41,8 +41,7 @@ class Solution:
         tlt: int = 0
         prev_program_step: str = "r"
         for p in self.data:
-            new_pos: int = self.get_pattern_about_program_input(prev_program_step).index(p)
-            tlt += new_pos + 1
+            tlt += self.get_pattern_about_program_input(prev_program_step).index(p) + 1
             prev_program_step = p
 
         print(f"Part 01: {tlt}")
@@ -53,14 +52,11 @@ class Solution:
 
         tlt = 0
         curr_sym = "r"
-        new_pattern = []
-
         while pattern:
-            t = self.get_pattern_about_program_input(curr_sym)
-            options = sorted([(c, t.index(c)) for c in set(pattern)], key=lambda x: x[1])
+            new_pattern = self.get_pattern_about_program_input(curr_sym)
+            options = sorted([(c, new_pattern.index(c) + 1) for c in set(pattern)], key=lambda x: x[1])
             best_c, best_amt = options[-1]
-            new_pattern.append(best_c)
-            tlt += best_amt + 1
+            tlt += best_amt
             pattern.remove(best_c)
             curr_sym = best_c
 
