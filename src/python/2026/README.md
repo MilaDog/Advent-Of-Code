@@ -10,7 +10,7 @@
 | [Day 01](https://adventofcode.com/2026/day/1)  | Dusty Shed           | Python           | :star: :star: |
 | [Day 02](https://adventofcode.com/2026/day/2)  | Fulminating Farmland | Python           | :star: :star: |
 | [Day 03](https://adventofcode.com/2026/day/3)  | Foggy Forest         | Python           | :star: :star: |
-| [Day 04](https://adventofcode.com/2026/day/4)  |                      |                  |               |
+| [Day 04](https://adventofcode.com/2026/day/4)  | Perilous Pier        | Python           | :star: :star: |
 | [Day 05](https://adventofcode.com/2026/day/5)  |                      |                  |               |
 | [Day 06](https://adventofcode.com/2026/day/6)  |                      |                  |               |
 | [Day 07](https://adventofcode.com/2026/day/7)  |                      |                  |               |
